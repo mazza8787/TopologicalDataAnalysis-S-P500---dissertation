@@ -2,7 +2,7 @@
 
 Testing whether Topological Data Analysis can give an early warning of stock market crashes, using the full S&P 500 price history. The method uses Takens embeddings, persistent homology, and distances between persistence diagrams (landscape and Betti curve), evaluated on the dot-com crash, the 2008 financial crisis and the 2020 COVID crash.
 
-Part of my final-year dissertation, which won the **Outstanding Dissertation Prize** (Nottingham Trent University, 2026). The same pipeline is applied to earthquakes and El Niño events in two sibling repos on [my GitHub](https://github.com/mazza8787).
+Part of my final-year dissertation, which won the **Outstanding Dissertation Prize** (Nottingham Trent University, 2026). The same pipeline is applied to two other domains: [earthquakes](https://github.com/mazza8787/TopologicalDataAnalysis---EarthquakeDetection---Dissertation) and [El Niño events](https://github.com/mazza8787/TopologicalDataAnalysis---ElNino---Dissertation).
 
 ## Key findings
 
